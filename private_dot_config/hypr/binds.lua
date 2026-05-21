@@ -19,10 +19,11 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(menu .. " -show drun"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("app.zen_browser.zen"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("swaync-client --toggle-panel"))
-hl.bind(mainMod .. " + H", hl.dsp.exec_cmd("cliphist list | $menu -dmenu | cliphist decode | wl-copy"))
+hl.bind(mainMod .. " + H",
+    hl.dsp.exec_cmd("cliphist list | " .. menu .. " -dmenu | cliphist decode | wl-copy"))
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.exec_cmd("cliphist wipe"))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu .. " -show run"))
-hl.bind(mainMod .. " + SHIFT + Print",
+hl.bind(mainMod .. " + Print",
     hl.dsp.exec_cmd("grim ~/Pictures/screenshots/$(date +%Y-%m-%dT%H:%M:%S).png && notify-send -e 'Screenshot taken'"))
 hl.bind("Print", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | swappy -f -"))
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("hyprpicker --autocopy"))
