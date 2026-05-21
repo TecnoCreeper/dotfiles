@@ -12,7 +12,10 @@ PS1='[\u@\h \W]\$ '
 # wal colors
 (cat ~/.cache/wal/sequences &)
 
+# completions
 source /usr/share/nvm/init-nvm.sh
+eval "$(fzf --bash)"
 
+# custom aliases
 alias c='clear'
 alias update='yay; sudo flatpak update;'
